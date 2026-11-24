@@ -127,4 +127,4 @@ classDiagram
 Cada entidad es un **modelo Mongoose** (un `Schema` por colección) con índices para los accesos frecuentes
 (búsqueda por nombre/país, favoritos únicos por `userId + channelId`, historial por `userId + watchedAt`).
 La base de datos es **Amazon DocumentDB**, compatible con la API de MongoDB; las consideraciones de
-compatibilidad se describen en [[03-stack|03-stack]].
+compatibilidad se describen en [[03-stack|`03-stack`]].

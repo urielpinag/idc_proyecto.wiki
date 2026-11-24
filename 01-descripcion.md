@@ -2,7 +2,8 @@
 
 ## Problema
 
-La propuesta original de **TV Hub** parte de una necesidad cotidiana: muchas personas consumen canales de
+La propuesta original de **TV Hub** ([`../TV_Hub_Propuesta_Proyecto_Final.pdf`](https://github.com/urielpinag/idc_proyecto/blob/main/docs/TV_Hub_Propuesta_Proyecto_Final.pdf))
+parte de una necesidad cotidiana: muchas personas consumen canales de
 televisión por internet (IPTV) mediante listas **M3U** sueltas, que se desordenan, duplican canales y
 dependen de enlaces que cambian o dejan de funcionar. No existe un lugar único para buscar canales por
 **nombre, país o categoría**, marcar **favoritos**, retomar la **reproducción** donde se dejó ni llevar un
@@ -55,7 +56,7 @@ automatiza con **GitHub Actions** en dos ambientes (**Dev** y **Prod**) con apro
 ## Equipo y distribución de actividades
 
 Equipo de **2 personas**. La asignación por issue es explícita (**Persona A / Persona B**) en
-[`../issues.md`](https://github.com/urielpinag/idc_proyecto/blob/main/docs/issues.md); el reparto por área es el siguiente.
+[`docs/issues.md`](https://github.com/urielpinag/idc_proyecto/blob/main/docs/issues.md); el reparto por área es el siguiente.
 
 | Área de trabajo | Persona A | Persona B |
 |-----------------|-----------|-----------|

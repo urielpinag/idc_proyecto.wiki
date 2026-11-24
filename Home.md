@@ -30,9 +30,9 @@ Documentos de gestión del trabajo (fuera de la Wiki):
 Los diagramas están escritos en **Mermaid** dentro de los documentos Markdown, de modo que GitHub los
 renderiza sin herramientas adicionales:
 
-1. **Diagrama de clases** → [[02-componentes#diagrama-de-clases|02-componentes]]
-2. **Diagrama de infraestructura** → [[04-infraestructura#diagrama-de-infraestructura|04-infraestructura]]
-3. **Diagrama de deployment / CI-CD** → [[05-deployment#diagrama-de-deployment--ci-cd|05-deployment]]
+1. **Diagrama de clases** → [[02-componentes#diagrama-de-clases|`02-componentes`]]
+2. **Diagrama de infraestructura** → [[04-infraestructura#diagrama-de-infraestructura|`04-infraestructura`]]
+3. **Diagrama de deployment / CI-CD** → [[05-deployment#diagrama-de-deployment--ci-cd|`05-deployment`]]
 
 ## Estructura del repositorio
 
