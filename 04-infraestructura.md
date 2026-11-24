@@ -119,9 +119,9 @@ flowchart TB
 
 | Ambiente | Namespace EKS | Ingreso | Aprobación |
 |----------|---------------|---------|------------|
-| **Dev** | `dev` | URL pública (ALB) de Dev | Automático en push/PR |
+| **Dev** | `dev` | URL pública (ALB) de Dev | **Automático tras el merge a `main`** |
 | **Prod** | `prod` | URL pública (ALB) de Prod | **Required reviewers** + aprobación manual |
 
 ## Siguientes pasos
 
-Ver [[05-deployment|05-deployment]] para el flujo de CI/CD y [[06-estrategia-ramas|06-estrategia-ramas]] para el modelo de ramas.
+Ver [[05-deployment|`05-deployment`]] para el flujo de CI/CD y [[06-estrategia-ramas|`06-estrategia-ramas`]] para el modelo de ramas.
