@@ -56,7 +56,7 @@ automatiza con **GitHub Actions** en dos ambientes (**Dev** y **Prod**) con apro
 ## Equipo y distribución de actividades
 
 Equipo de **2 personas**. La asignación por issue es explícita (**Persona A / Persona B**) en
-[`docs/issues.md`](https://github.com/urielpinag/idc_proyecto/blob/main/docs/issues.md); el reparto por área es el siguiente.
+[`../issues.md`](https://github.com/urielpinag/idc_proyecto/blob/main/docs/issues.md); el reparto por área es el siguiente.
 
 | Área de trabajo | Persona A | Persona B |
 |-----------------|-----------|-----------|
