@@ -35,7 +35,7 @@ Reglas en **Settings → Branches → main**:
 
 1. Crear la rama desde `main` (`git switch -c feature/12-favoritos`).
 2. Desarrollar con commits pequeños y mensaje claro.
-3. Abrir **PR** con [`.github/pull_request_template.md`](https://github.com/urielpinag/idc_proyecto/blob/main/.github/pull_request_template.md),
+3. Abrir **PR** con [`../.github/pull_request_template.md`](https://github.com/urielpinag/idc_proyecto/blob/main/.github/pull_request_template.md),
    describiendo el cambio y los criterios de aceptación.
 4. Se ejecuta el pipeline del **PR**: build + pruebas unitarias + cobertura + construcción de la imagen
    (**sin despliegue**).
